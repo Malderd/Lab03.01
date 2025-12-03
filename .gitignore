@@ -1,0 +1,2 @@
+*.log #Ignore files with .log
+*.dll #Ignore files with .dll
